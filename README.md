@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rutik-bhendarkar/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0032-longest-valid-parentheses](https://github.com/rutik-bhendarkar/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0127-word-ladder](https://github.com/rutik-bhendarkar/leetcode/tree/master/0127-word-ladder) |
 | [0721-accounts-merge](https://github.com/rutik-bhendarkar/leetcode/tree/master/0721-accounts-merge) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rutik-bhendarkar/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/rutik-bhendarkar/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [1301-number-of-paths-with-max-score](https://github.com/rutik-bhendarkar/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [3620-network-recovery-pathways](https://github.com/rutik-bhendarkar/leetcode/tree/master/3620-network-recovery-pathways) |
 ## Topological Sort
@@ -167,4 +169,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/rutik-bhendarkar/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/rutik-bhendarkar/leetcode/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
