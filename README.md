@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0002-add-two-numbers) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rutik-bhendarkar/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/rutik-bhendarkar/leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/rutik-bhendarkar/leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rutik-bhendarkar/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/rutik-bhendarkar/leetcode/tree/master/0721-accounts-merge) |
 | [1260-shift-2d-grid](https://github.com/rutik-bhendarkar/leetcode/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/rutik-bhendarkar/leetcode/tree/master/1288-remove-covered-intervals) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/rutik-bhendarkar/leetcode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rutik-bhendarkar/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1288-remove-covered-intervals](https://github.com/rutik-bhendarkar/leetcode/tree/master/1288-remove-covered-intervals) |
