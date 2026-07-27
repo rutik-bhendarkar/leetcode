@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rutik-bhendarkar/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/rutik-bhendarkar/leetcode/tree/master/0037-sudoku-solver) |
 | [0127-word-ladder](https://github.com/rutik-bhendarkar/leetcode/tree/master/0127-word-ladder) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rutik-bhendarkar/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/rutik-bhendarkar/leetcode/tree/master/0721-accounts-merge) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rutik-bhendarkar/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0037-sudoku-solver](https://github.com/rutik-bhendarkar/leetcode/tree/master/0037-sudoku-solver) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/rutik-bhendarkar/leetcode/tree/master/0721-accounts-merge) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/rutik-bhendarkar/leetcode/tree/master/0037-sudoku-solver) |
 | [0827-making-a-large-island](https://github.com/rutik-bhendarkar/leetcode/tree/master/0827-making-a-large-island) |
 | [1260-shift-2d-grid](https://github.com/rutik-bhendarkar/leetcode/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/rutik-bhendarkar/leetcode/tree/master/1301-number-of-paths-with-max-score) |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/rutik-bhendarkar/leetcode/tree/master/0037-sudoku-solver) |
 | [0052-n-queens-ii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0052-n-queens-ii) |
 ## Simulation
 |  |
