@@ -1,30 +1,39 @@
 class Solution {
-    int[] disc, low;
-    int time = 1;
-    List<List<Integer>> ans = new ArrayList<>();
-    Map<Integer,List<Integer>> edgeMap = new HashMap<>();
-    public List<List<Integer>> criticalConnections(int n, List<List<Integer>> connections) {
-        disc = new int[n];
-        low = new int[n];
-        for (int i = 0; i < n; i++)
-            edgeMap.put(i, new ArrayList<Integer>());
-        for (List<Integer> conn : connections) {
-            edgeMap.get(conn.get(0)).add(conn.get(1));
-            edgeMap.get(conn.get(1)).add(conn.get(0));
+    public int timer=1;
+    void dfs(int node,int parent,int[] vis,int[]tim,int[]low,List<List<Integer>>adj,List<List<Integer>>bridge){
+        vis[node]=1;
+        tim[node]=low[node]=timer;
+        timer++;
+
+        for(Integer it:adj.get(node)){
+            if(it==parent) continue;
+            if(vis[it]==0){
+                dfs(it,node,vis,tim,low,adj,bridge);
+                low[node]=Math.min(low[node],low[it]);
+
+                if(low[it]>tim[node]){
+                   bridge.add(Arrays.asList(it,node));
+                }
+            }else{
+                low[node]=Math.min(low[node],low[it]);
+            }
         }
-        dfs(0, -1);
-        return ans;
     }
-    public void dfs(int curr, int prev) {
-        disc[curr] = low[curr] = time++;
-        for (int next : edgeMap.get(curr)) {
-            if (disc[next] == 0) {
-                dfs(next, curr);
-                low[curr] = Math.min(low[curr], low[next]);
-            } else if (next != prev)
-                low[curr] = Math.min(low[curr], disc[next]);
-            if (low[next] > disc[curr]) 
-                ans.add(Arrays.asList(curr, next));
+    public List<List<Integer>> criticalConnections(int n, List<List<Integer>> connections) {
+        List<List<Integer>> adj=new ArrayList<>();
+        for(int i=0;i<n;i++) adj.add(new ArrayList<>());
+
+        for(List<Integer> it:connections){
+            int u=it.get(0);
+            int v=it.get(1);
+            adj.get(u).add(v);
+            adj.get(v).add(u);
         }
+        int[]vis=new int[n];
+        int[]tim=new int[n];
+        int[]low=new int[n];
+        List<List<Integer>> bridge=new ArrayList<>();
+        dfs(0,-1,vis,tim,low,adj,bridge);
+        return bridge;
     }
 }
