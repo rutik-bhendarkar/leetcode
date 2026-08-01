@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0002-add-two-numbers) |
+| [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rutik-bhendarkar/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/rutik-bhendarkar/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0002-add-two-numbers) |
 | [0025-reverse-nodes-in-k-group](https://github.com/rutik-bhendarkar/leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/rutik-bhendarkar/leetcode/tree/master/0044-wildcard-matching) |
+| [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
 ## Hash Table
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/rutik-bhendarkar/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0037-sudoku-solver](https://github.com/rutik-bhendarkar/leetcode/tree/master/0037-sudoku-solver) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/rutik-bhendarkar/leetcode/tree/master/0721-accounts-merge) |
 | [0827-making-a-large-island](https://github.com/rutik-bhendarkar/leetcode/tree/master/0827-making-a-large-island) |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/rutik-bhendarkar/leetcode/tree/master/0044-wildcard-matching) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0132-palindrome-partitioning-ii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0132-palindrome-partitioning-ii) |
+| [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
 | [1301-number-of-paths-with-max-score](https://github.com/rutik-bhendarkar/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/rutik-bhendarkar/leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rutik-bhendarkar/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -315,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/rutik-bhendarkar/leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
