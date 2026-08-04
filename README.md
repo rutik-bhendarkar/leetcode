@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/rutik-bhendarkar/leetcode/tree/master/0070-climbing-stairs) |
 | [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rutik-bhendarkar/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/rutik-bhendarkar/leetcode/tree/master/0877-stone-game) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rutik-bhendarkar/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/rutik-bhendarkar/leetcode/tree/master/0044-wildcard-matching) |
+| [0070-climbing-stairs](https://github.com/rutik-bhendarkar/leetcode/tree/master/0070-climbing-stairs) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0132-palindrome-partitioning-ii](https://github.com/rutik-bhendarkar/leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0486-predict-the-winner](https://github.com/rutik-bhendarkar/leetcode/tree/master/0486-predict-the-winner) |
@@ -344,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0877-stone-game](https://github.com/rutik-bhendarkar/leetcode/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/rutik-bhendarkar/leetcode/tree/master/1406-stone-game-iii) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/rutik-bhendarkar/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
